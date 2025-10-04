@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Example</title>
+  <!-- <link rel="stylesheet" href="styles.css"> -->
+   <style>
+    /* Element selector */
+p {
+  color: #6b0b0b;
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+/* Class selector */
+.intro {
+  color: #07cc00;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ID selector */
+#main-header {
+  text-align: center;
+  color: #df17ba;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Circular image */
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+}
+
+/* Multiple elements using same class */
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #ffcc00;
+  margin: 10px;
+  display: inline-block;
+  text-align: center;
+  line-height: 100px;
+  font-weight: bold;
+}
+
+   </style>
+</head>
+<body>
+
+  <!-- ID selector -->
+  <h1 id="main-header">Welcome to My Website</h1>
+
+  <!-- Class selector -->
+  <p class="intro">This is a paragraph styled using a class selector.</p>
+
+  <!-- Element selector -->
+  <p>This paragraph is styled using an element selector.</p>
+
+  <!-- Circular image -->
+  <img src="profile.jpg" alt="Profile" class="profile-pic">
+
+  <!-- Multiple elements using same class -->
+  <div class="box">Box 1</div>
+  <div class="box">Box 2</div>
+
+</body>
+</html>

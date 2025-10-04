@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Manipulation Demo</title>
+  <style>
+    .highlight {
+      background-color: yellow;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <h2>DOM Manipulation Example</h2>
+  </div>
+
+  <button id="addBtn">Add New Element</button>
+  <button id="removeBtn">Remove Last Element</button>
+
+  <script>
+    const container = document.getElementById("container");
+
+    document.getElementById("addBtn").addEventListener("click", () => {
+      const newDiv = document.createElement("div");
+      newDiv.textContent = "I am a new div!";
+      newDiv.classList.add("highlight");
+      container.appendChild(newDiv);
+    });
+
+    document.getElementById("removeBtn").addEventListener("click", () => {
+      if (container.lastElementChild.tagName === "DIV") {
+        container.lastElementChild.remove();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Listener Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    #myBtn {
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #myBtn:hover {
+      background: #45a049;
+    }
+
+    #box {
+      width: 150px;
+      height: 150px;
+      background: lightgray;
+      border: 2px solid #333;
+      margin: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    #myForm {
+      margin-top: 20px;
+    }
+
+    input[type="text"] {
+      padding: 8px;
+      margin-right: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="submit"] {
+      padding: 8px 16px;
+      background: #2196F3;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background: #0b7dda;
+    }
+  </style>
+</head>
+<body>
+  <h1>Event Listener Examples</h1>
+
+  <!-- 1. Click Event -->
+  <button id="myBtn">Click Me</button>
+
+  <!-- 2. Mouseover Event -->
+  <div id="box">Hover me!</div>
+
+  <!-- 3. Submit Event -->
+  <form id="myForm">
+    <input type="text" placeholder="Enter your name" required>
+    <input type="submit" value="Submit">
+  </form>
+
+  <script>
+    // 1. Click Event Listener
+    const btn = document.getElementById("myBtn");
+    btn.addEventListener("click", (event) => {
+      alert("Button clicked!");
+      console.log("Click event object:", event);
+    });
+
+    // 2. Mouseover and Mouseout Events
+    const box = document.getElementById("box");
+    box.addEventListener("mouseover", () => {
+      box.style.backgroundColor = "lightblue";
+    });
+    box.addEventListener("mouseout", () => {
+      box.style.backgroundColor = "lightgray";
+    });
+
+    // 3. Submit Event
+    const form = document.getElementById("myForm");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault(); // stop page reload
+      alert("Form submitted!");
+      console.log("Submit event object:", event);
+    });
+  </script>
+</body>
+</html>

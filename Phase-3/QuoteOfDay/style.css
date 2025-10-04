@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+}
+h1 {
+  color: #0077cc;
+}
+button {
+  padding: 10px 20px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #005fa3;
+}
+#quoteBox {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #333;
+}

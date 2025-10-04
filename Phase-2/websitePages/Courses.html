@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Page - Student Portal</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        /* Container for Course Cards */
+        .course-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* Individual Course Card */
+        .course-card {
+            flex-basis: 300px;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Course Title */
+        .course-card h2 {
+            margin-top: 0;
+            color: #2575fc;
+        }
+
+        /* Course Description */
+        .course-card p {
+            flex-grow: 1;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        /* Course Link */
+        .course-card a {
+            text-decoration: none;
+            color: white;
+            background-color: #4CAF50;
+            padding: 8px 12px;
+            border-radius: 5px;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .course-card a:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Courses</h1>
+
+    <div class="course-container">
+        <!-- Course Card 1 -->
+        <div class="course-card">
+            <h2>Web Development</h2>
+            <p>Learn HTML, CSS, and JavaScript to build responsive and interactive websites from scratch.</p>
+            <a href="#">Learn More</a>
+        </div>
+
+        <!-- Course Card 2 -->
+        <div class="course-card">
+            <h2>Data Science</h2>
+            <p>Explore Python, data analysis, visualization, and basic machine learning techniques.</p>
+            <a href="#">Learn More</a>
+        </div>
+
+        <!-- Course Card 3 -->
+        <div class="course-

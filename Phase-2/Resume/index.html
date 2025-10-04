@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <style>
+    /* General styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* professional font */
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid #2575fc;
+      padding-bottom: 15px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #2575fc;
+    }
+
+    header p {
+      margin: 5px 0 0 0;
+      font-style: italic;
+      color: #555;
+    }
+
+    /* Two-column layout using Flexbox */
+    .columns {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap; /* stacks columns on small screens */
+    }
+
+    .left-column, .right-column {
+      flex: 1; /* each column takes equal width */
+      min-width: 250px; /* ensures columns don't get too small */
+    }
+
+    section {
+      margin-bottom: 25px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #ddd; /* visual separation */
+    }
+
+    h2 {
+      color: #444;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    /* Styling for text spacing */
+    p, li {
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Jenny Sharma</h1>
+      <p>Frontend Developer | React Enthusiast</p>
+    </header>
+
+    <div class="columns">
+      <!-- Left Column -->
+      <div class="left-column">
+        <section>
+          <h2>Education</h2>
+          <p>BCA, Eternal University (2021–2024)</p>
+        </section>
+
+        <section>
+          <h2>Skills</h2>
+          <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>React, Git/GitHub</li>
+            <li>Problem Solving</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Right Column -->
+      <div class="right-column">
+        <section>
+          <h2>Experience</h2>
+          <ul>
+            <li>Internship at ABC Tech – Web Development</li>
+            <li>Freelance projects in portfolio design</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Projects</h2>
+          <ul>
+            <li>Personal portfolio website</li>
+            <li>To-Do List App using JavaScript</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

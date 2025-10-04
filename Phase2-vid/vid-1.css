@@ -1,0 +1,25 @@
+/* Apply box-sizing to all elements and pseudo-elements */
+* {
+  box-sizing: border-box;
+  margin: 0;      /* Reset default margin */
+  padding: 0;     /* Reset default padding */
+}
+
+/* Default font and background for entire website */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #970f0f;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Example box styling */
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 2px solid #333;
+  background-color: #fff;
+  margin-top: 20px;
+  text-align: center;
+}

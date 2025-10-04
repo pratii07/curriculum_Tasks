@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Console & Debug Example</title>
+</head>
+<body>
+  <h1>Check the Console!</h1>
+  <button id="runBtn">Run Code</button>
+
+  <script>
+    const runBtn = document.getElementById("runBtn");
+
+    runBtn.addEventListener("click", () => {
+      let x = 15;
+      let y = 10;
+
+      // console.log("x =", x); // check x
+      // console.log("y =", y); // check y
+
+      // Add numbers
+      let sum = add(x, y);
+      // console.log("Sum =", sum);
+
+      // ReferenceError example (z is not defined)
+      // console.log(z);
+       
+      // TypeError example
+      let num = 10;
+      // num.toUpperCase(); // will cause TypeError
+
+      // Set a breakpoint here to step through code
+      debugger; 
+      console.log("This line runs after breakpoint");
+    });
+
+    function add(a, b) {
+      return a + b;
+    }
+  </script>
+</body>
+</html>

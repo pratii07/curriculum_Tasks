@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Transition vs Keyframes</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  section {
+    margin-bottom: 50px;
+  }
+
+  /* --- TRANSITION EXAMPLE --- */
+  .transition-box {
+    width: 150px;
+    height: 150px;
+    background-color: #4CAF50;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+    margin: 20px auto;
+    cursor: pointer;
+  }
+
+  .transition-box:hover {
+    background-color: #2196F3;
+    transform: scale(1.2);
+  }
+
+  /* --- KEYFRAMES ANIMATION EXAMPLE --- */
+  .fade-in-box {
+    width: 150px;
+    height: 150px;
+    background-color: #FF5722;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+    margin: 20px auto;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  p {
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto;
+  }
+</style>
+</head>
+<body>
+
+<h1>CSS Transition vs Keyframes Animation</h1>
+
+<section>
+  <h2>Transition Example (Hover Me)</h2>
+  <p>The green box below changes color and size smoothly when you hover over it.</p>
+  <div class="transition-box">Hover Me</div>
+</section>
+
+<section>
+  <h2>Keyframes Animation Example (Fade In)</h2>
+  <p>The orange box below fades in from invisible to visible when the page loads.</p>
+  <div class="fade-in-box">Hello!</div>
+</section>
+
+</body>
+</html>
